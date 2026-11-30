@@ -1,81 +1,74 @@
-# 👋 Stéphane Arrami
+# Stéphane Arrami
 
-**Architecte de l'Information · Fondateur du studio Citywizz · Formateur Web (Jurys DREETS) · Expert Accessibilité (RGAA/WCAG)**
-📍 Lyon, France · 🌐 [stephane-arrami.com](https://stephane-arrami.com) · 🏢 [Citywizz.com](https://citywizz.com) · 💼 [LinkedIn](https://linkedin.com/in/stephane-arrami)
+**Architecte de l'Information · Fondateur du studio Citywizz · Formateur Web (Jury national DREETS) · Expert Accessibilité (RGAA/WCAG) & Certifié Opquast**
 
-> Je conçois des écosystèmes numériques performants, éthiques et accessibles, reliant ingénierie web, mémoire culturelle et pédagogie active.
+Basé à Lyon, France (interventions sur site ou à distance)
 
----
+* Site personnel et formations : [stephane-arrami.com](https://stephane-arrami.com)
+* Studio d'architecture de l'information : [citywizz.com](https://citywizz.com)
+* Profil professionnel : [LinkedIn de Stéphane Arrami](https://linkedin.com/in/stephane-arrami)
 
-## 🎯 Domaines d'Expertise
+> Je conçois des écosystèmes numériques performants, sobres et accessibles, reliant ingénierie web, architecture documentaire et pédagogie active.
 
-- 🏗️ **Architecture Web** : WordPress (FSE, Bricks), React, Next.js, Astro, PHP, structuration de données.
-- ♿ **Accessibilité & Qualité** : Audits RGAA/WCAG, écoconception numérique, performance (Core Web Vitals).
-- 📚 **Patrimoine & Données** : Omeka S, Dublin Core, Zotero, archivage numérique et interopérabilité.
-- 🤖 **Intégration IA** : RAG, UX agentique, automatisation de flux (n8n, Make).
-- 🎓 **Formation** : Mentor OpenClassrooms, jury de certification, accompagnement d'équipes techniques.
+## Domaines d'expertise
 
-> 💡 **Positionnement** : Au-delà du développement logiciel pur (devenu une commodité), ce référentiel se concentre sur la conception d'écosystèmes durables : architecture informatique, résolution de problèmes complexes et maîtrise stratégique du numérique.
+* **Architecture Web et CMS** : WordPress (FSE, Bricks, architectures découplées), React, Next.js, Astro, PHP et modélisation de données.
+* **Accessibilité et Qualité Web** : Audits de conformité RGAA/WCAG, référentiel Opquast, écoconception numérique et performance (Core Web Vitals).
+* **Patrimoine et Ingénierie Documentaire** : Omeka S, GED, Dublin Core, Zotero, archivage pérenne et interopérabilité des données.
+* **Intégration IA et Automatisation** : Architectures RAG, UX agentique, orchestration de flux métiers (n8n, Make).
+* **Formation et Certification** : Jury d'État habilité DREETS (titres professionnels DWWM et CDUI), mentorat OpenClassrooms, ingénierie pédagogique (emlyon, GRETA).
 
----
+> **Positionnement** : Au-delà du développement logiciel pur, ce profil met l'accent sur la conception de systèmes d'information durables : gouvernance des données, accessibilité native (« Shift-Left ») et autonomie des équipes.
 
-## 📂 Mes Dépôts Phares
+## Dépôts phares et ressources techniques
 
-### 🚀 Projets Récents & Professionnels
-- 🏛️ [**Architectures Web & IA**](https://github.com/arrami/arrami/tree/main/architectures-web-ia/) : Blueprints, cas pratiques et méthodologie (RAG, Headless, NoCode, FSE).
-- ⚛️ [**React Boilerplate Pro**](https://github.com/arrami/react-boilerplate-pro/) : Template React TypeScript prêt à l'emploi.
-- 🎨 [**Europeana References App**](https://github.com/arrami/europeana-references-app/) : Application React de recherche de références visuelles (API Europeana).
-- 📊 [**DataGouv App**](https://github.com/arrami/datagouv-app/) : Exploration et visualisation de données ouvertes (data.gouv.fr).
-- 📄 [**CV Professionnel**](https://github.com/arrami/cv-stephane-arrami/) : CV en ligne axé sur le développement, la culture numérique et le design de l'information.
+### Architectures et applications
 
-### 🛠️ Outils & Ressources Techniques
-- 🐳 [**Docker WordPress**](https://github.com/arrami/dockerwordpress/) : Environnement local WordPress conteneurisé.
-- 📦 [**Webpack Multipage**](https://github.com/arrami/webpack-multipage/) : Configuration Webpack optimisée pour sites multi-pages.
-- 🎨 [**Sass Exo 01**](https://github.com/arrami/sass-exo-01/) : Exercices et bonnes pratiques des préprocesseurs CSS.
-- ⌨️ [**WebDev Shortcuts**](https://github.com/arrami/WebDev-Shortcuts/) : Aide-mémoire des raccourcis pour le développement web.
+* [**Architectures Web et IA**](https://github.com/arrami/arrami/tree/main/architectures-web-ia/) : Référentiel de blueprints, schémas Mermaid et cas pratiques (RAG, Headless, patrimoine, workflows).
+* [**Europeana References App**](https://github.com/arrami/europeana-references-app/) : Application React de recherche de références visuelles exploitant l'API Europeana.
+* [**DataGouv App**](https://github.com/arrami/datagouv-app/) : Explorateur Python (console et interface web Streamlit) pour l'interrogation et l'export des données ouvertes de data.gouv.fr.
+* [**React Boilerplate Pro**](https://github.com/arrami/react-boilerplate-pro/) : Modèle d'application React et TypeScript configuré pour la production.
+* [**CV Professionnel**](https://github.com/arrami/cv-stephane-arrami/) : Curriculum vitæ structuré orienté architecture de l'information, éco-gestion et transmission.
 
-### 🎓 Formation & Mentorat
-- 🎯 [**OC TheArtBox**](https://github.com/arrami/oc-theartbox/) : Supports et aide-mémoire pour le mentorat OpenClassrooms.
+### Environnements et outils
 
-### 🎨 Projets Artistiques & Expérimentaux
-- 🖼️ [**Keith Haring**](https://github.com/arrami/keith-haring/) : Projet artistique et expérimentation web interactive.
+* [**Docker WordPress**](https://github.com/arrami/dockerwordpress/) : Environnement de développement local WordPress conteneurisé.
+* [**Webpack Multipage**](https://github.com/arrami/webpack-multipage/) : Configuration Webpack optimisée pour les architectures web multi-pages.
+* [**WebDev Shortcuts**](https://github.com/arrami/WebDev-Shortcuts/) : Aide-mémoire technique des raccourcis pour l'environnement de développement.
+* [**OC TheArtBox**](https://github.com/arrami/oc-theartbox/) : Supports méthodologiques et guides de bonnes pratiques pour le mentorat de développeurs web.
 
----
+## Écosystème, studio et initiatives
 
-## 🌐 Mon Studio, Mes Sites & Mes Initiatives
+### Studio et ingénierie pédagogique
 
-### 🏢 Studio & Formation
-- **Citywizz** : Mon studio d'architecture web ([citywizz.com](https://citywizz.com)). Écosystème applicatif et guide local intelligent dédié à la valorisation du territoire lyonnais.
-- **Wanimi** : Formation web et accompagnement technique pour les professionnels du numérique.
+* [**Citywizz**](https://citywizz.com) : Studio de design éditorial et d'architecture de l'information à Lyon (refonte WordPress, conformité RGAA, ingénierie documentaire Omeka S et automatisation n8n).
+* **Wanimi** : Plateforme de ressources pédagogiques et d'accompagnement technique pour les professionnels du numérique.
 
-### 📚 Sites de Connaissance & Lexiques
-- **Définitions Digital** : Lexique structuré des métiers et cadres méthodologiques du numérique ([definitions-digital.com](https://definitions-digital.com/)).
-- **Dictionnaire Numérique** : Un nouveau mot chaque jour sur les technologies et usages du web ([dictionnaire-numerique.fr](https://dictionnaire-numerique.fr/)).
+### Bases de connaissances et lexiques
 
-### 🎨 Expérimentations Techniques
-- **CodePen** : Expérimentations front-end, snippets CSS/JS et démos interactives ([codepen.io/citywizz](https://codepen.io/citywizz)).
+* [**Définitions Digital**](https://definitions-digital.com/) : Infrastructure francophone de littératie numérique rassemblant plus de 7 000 définitions structurées par domaines et niveaux.
+* [**Dictionnaire Numérique**](https://dictionnaire-numerique.fr/) : Lexique visuel et contextualisé dédié au design interactif, à l'IA et aux sciences de l'information.
 
-### 🏛️ Patrimoine & Médias
-- **Tasdawit** : Bibliothèque humaine des mémoires partagées, archive communautaire via Omeka S.
-- **Kabyle.com** : Média communautaire historique (depuis 1999), gestion de l'archivage et de l'audience.
-- **LyonInfo.fr** : Média des diversités culturelles et annuaire lyonnais.
-- **Madacity** : Guide culturel et encyclopédie visuelle de Madagascar (projet en cours).
+### Médias, patrimoine et veille technique
 
----
+* **Tasdawit** : Bibliothèque numérique des mémoires partagées et archive communautaire propulsée sous Omeka S.
+* **Kabyle.com** : Média communautaire historique (depuis 1999) — pilotage éditorial, archivage sémantique et gestion d'audience.
+* **LyonInfo.fr** : Portail éditorial des diversités culturelles et annuaire local lyonnais.
+* **Madacity** : Guide culturel et encyclopédie visuelle dédiée à Madagascar.
+* [**Profil CodePen Citywizz**](https://codepen.io/citywizz) : Prototypes d'interfaces, expérimentations CSS/JS accessibles et composants front-end.
 
-## 🛠️ Stack Technique Principale
+## Stack technique principale
 
-| Catégorie | Technologies |
+| Domaine | Technologies et outils |
 | :--- | :--- |
-| **Frontend** | React, Next.js, Astro, WordPress FSE, Tailwind CSS, TypeScript |
-| **Backend / Data** | PHP, Node.js, PostgreSQL, MariaDB, Omeka S, REST API / GraphQL |
-| **Outils & DevOps** | Git, GitHub Actions, Docker, n8n, Figma, Mermaid.js |
-| **Qualité** | Axe-core, Lighthouse, Playwright, RankMath, Matomo, Plausible Analytics |
+| **Frontend et Intégration** | React, Next.js, Astro, WordPress (FSE, Bricks), TypeScript, Tailwind CSS |
+| **Backend et Bases de données** | PHP, Node.js, Python, PostgreSQL, MariaDB, Omeka S, API REST et GraphQL |
+| **DevOps et Automatisation** | Git, GitHub Actions, Docker, n8n, Figma, Mermaid.js |
+| **Qualité, Accessibilité et Mesure** | Axe-core, Lighthouse, Playwright, Opquast, Matomo, Plausible Analytics |
 
----
+## Contact
 
-## 📬 Me Contacter
+Pour une mission d'audit (architecture SI, RGAA, SEO sémantique), une refonte éditoriale via le studio Citywizz ou une intervention pédagogique dans l'enseignement supérieur :
 
-Une idée de projet, un besoin de structuration de connaissances ou une mission via mon studio sur la région lyonnaise ? Discutons de la manière dont nous pouvons rendre votre écosystème numérique plus robuste, accessible et pérenne.
-
-📧 **contact@stephane-arrami.com**
+* Courriel : [contact@stephane-arrami.com](mailto:contact@stephane-arrami.com)
+* Formulaire et prise de rendez-vous : [stephane-arrami.com](https://stephane-arrami.com)
